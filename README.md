@@ -27,7 +27,7 @@
   </h1>
 
   <h3 align="center" style="color:#555; font-weight: normal;">
-    Student | Aspiring Developer
+    Student | Artifical Intelligent
   </h3>
 
   <hr style="
