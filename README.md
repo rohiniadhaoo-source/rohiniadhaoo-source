@@ -1,64 +1,83 @@
-<!-- ================= HEADER SECTION ================= -->
-<div style="
-  background: linear-gradient(135deg, #e3f2fd, #fce4ec);
-  padding: 30px;
-  border-radius: 15px;
-  position: relative;
-  margin-bottom: 25px;
-">
+<div align="center">
 
-  <!-- Profile Image -->
-  <img
-    src="https://avatars.githubusercontent.com/u/your-github-id"
-    alt="Rohini Adhaoo"
-    style="
-      width: 130px;
-      height: 130px;
-      border-radius: 50%;
-      position: absolute;
-      top: 25px;
-      right: 25px;
-      border: 4px solid white;
-    "
-  />
+# Hi 👋, I'm Rohini Adhaoo
 
-  <h1 align="center" style="margin-bottom: 5px;">
-    Hi 👋, I'm <span style="color:#1565c0;">Rohini Adhaoo</span>
-  </h1>
+### 💻 Student | Artificial Intelligence Enthusiast | Future Developer
 
-  <h3 align="center" style="color:#555; font-weight: normal;">
-    Student | Artifical Intelligent
-  </h3>
-
-  <hr style="
-    width: 85%;
-    margin: 20px auto;
-    border: none;
-    height: 2px;
-    background: linear-gradient(to right, #42a5f5, #ec407a);
-  " />
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=25&duration=3000&color=36BCF7&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;AI+%7C+Programming+%7C+Technology;Always+Learning+New+Things+🚀" />
 
 </div>
 
-<!-- ================= CONNECT SECTION ================= -->
-<h3 style="color:#1565c0;">🌐 Connect with me</h3>
-<p>
-  <a href="https://linkedin.com/in/rohini-adhaoo-0493bb385" target="_blank">
-    <img
-      src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg"
-      width="40"
-      height="40"
-      style="margin-right:10px;"
-    />
-  </a>
+---
+
+## 🚀 About Me
+
+✨ Passionate about programming and technology  
+✨ Currently learning Artificial Intelligence & Web Development  
+✨ Interested in Software Development and Problem Solving  
+✨ Focused on improving coding skills every day  
+
+---
+
+## 🌐 Connect With Me
+
+<p align="left">
+<a href="https://linkedin.com/">
+<img src="https://skillicons.dev/icons?i=linkedin" />
+</a>
+<a href="https://github.com/rohiniadhaoo-source">
+<img src="https://skillicons.dev/icons?i=github" />
+</a>
 </p>
 
-<!-- ================= SKILLS SECTION ================= -->
-<h3 style="color:#1565c0;">🛠 Languages & Tools</h3>
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="45" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="45" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="45" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="45" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="45" />
+---
+
+# 💻 Tech Stack
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=c,cpp,html,css,java,python,javascript,git,github,vscode" />
 </p>
+
+---
+
+# 📊 GitHub Statistics
+
+<div align="center">
+
+![](https://github-readme-stats.vercel.app/api?username=rohiniadhaoo-source&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)
+
+![](https://github-readme-streak-stats.herokuapp.com/?user=rohiniadhaoo-source&theme=tokyonight&hide_border=true)
+
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=rohiniadhaoo-source&theme=tokyonight&hide_border=true&layout=compact)
+
+</div>
+
+---
+
+# 📈 Contribution Graph
+
+[![Rohini's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=rohiniadhaoo-source&theme=tokyo-night)](https://github.com/rohiniadhaoo-source)
+
+---
+
+# 🏆 GitHub Trophies
+
+![](https://github-profile-trophy.vercel.app/?username=rohiniadhaoo-source&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4)
+
+---
+
+# ✨ Quote
+
+<div align="center">
+
+### “Success in technology comes from continuous learning and consistent practice.”
+
+</div>
+
+---
+
+<div align="center">
+
+### ⭐ Thank You for Visiting My Profile ⭐
+
+</div>
